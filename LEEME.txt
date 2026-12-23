@@ -1,0 +1,21 @@
+CUENTAS - Aplicación web instalable para iPhone
+
+CONTENIDO
+- index.html: aplicación
+- manifest.webmanifest: configuración de instalación
+- sw.js: caché para uso sin conexión
+- icon.png: icono de Cuentas
+
+INSTALACIÓN EN IPHONE
+1. Publica el contenido de esta carpeta en un sitio HTTPS (por ejemplo, el mismo servicio de alojamiento usado para CORTA GOLF, en una carpeta o dirección separada).
+2. Abre la dirección HTTPS en Safari en el iPhone.
+3. Pulsa Compartir y elige Añadir a pantalla de inicio.
+4. Confirma el nombre Cuentas.
+
+La instalación como icono requiere HTTPS. No es una app nativa de App Store. Los datos se guardan localmente en el navegador/dispositivo. El primer acceso necesita conexión; después, los archivos de la app quedan disponibles sin conexión.
+
+REGLAS
+- Entrada se resta del saldo individual.
+- Corta, Skins, O'Yes, Medal, Parejas, Birdies y Otros se capturan como importes positivos o negativos y cada rubro debe sumar cero.
+- Skins: (skins ganados por jugador x número de jugadores - total de skins ganados) x valor por skin.
+- El balance general final debe ser igual al negativo del total de entradas, si todos los rubros de juego suman cero.
