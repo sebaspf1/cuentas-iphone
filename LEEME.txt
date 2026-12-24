@@ -19,3 +19,5 @@ REGLAS
 - Corta, Skins, O'Yes, Medal, Parejas, Birdies y Otros se capturan como importes positivos o negativos y cada rubro debe sumar cero.
 - Skins: (skins ganados por jugador x número de jugadores - total de skins ganados) x valor por skin.
 - El balance general final debe ser igual al negativo del total de entradas, si todos los rubros de juego suman cero.
+
+Versión 1.4: controles + y − grandes y visibles junto a cada captura de dinero. + suma; − resta. El control también aplica a Entrada.
