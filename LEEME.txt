@@ -23,3 +23,5 @@ REGLAS
 Versión 1.4: controles + y − grandes y visibles junto a cada captura de dinero. + suma; − resta. El control también aplica a Entrada.
 
 Versión 1.5: botones + y − únicamente en la sección de captura. La liquidación final es de solo lectura y muestra los importes calculados, sin controles para cambiar signos.
+
+Versión 1.6: se respeta el signo elegido en captura para todos los rubros, incluida Entrada. No se invierte automáticamente la entrada en el saldo final. Positivo suma; negativo resta.
